@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <PlatformTarget>x64</PlatformTarget>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="OpenCvSharp5.Windows" Version="5.1.0.20261125" />
+    <Content Include="Models\**\*" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Dataset-240\Проверка\*.jpg" Link="Проверка\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Dataset-adaptive443\answers.tsv" Link="answers.tsv" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Dataset-adaptive443\Итоговая проверка\*.jpg" Link="Проверка порогов 443\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Dataset-adaptive443\Проверка\*.jpg" Link="Подбор порогов 22\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Dataset-expanded\training-443.txt" Link="training-443.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Dataset-expanded\Проверка\*.jpg" Link="Проверка 443\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Dataset-tuned\Проверка\*.jpg" Link="Проверка DINOv2\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Dataset-threshold353\Проверка\*.jpg" Link="Проверка порогов\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Dataset-radial\Проверка\*.jpg" Link="Новые фото\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Dataset-240\Вторая проверка\*.jpg" Link="Проверка\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Dataset-240\Новые фото\*.jpg" Link="Проверка\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Dataset-240\Проверка 309\*.jpg" Link="Проверка\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
+
+
+
+

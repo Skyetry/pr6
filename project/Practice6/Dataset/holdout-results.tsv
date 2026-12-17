@@ -1,0 +1,19 @@
+class	file	top1	score	margin	similarity	accepted	top3	closerToBackground
+_unknown	137947111.jpg	ak103	0.1113	0.0220	0.8062	False	False	True
+_unknown	18125357.jpg	beryl	0.0483	0.0019	0.1527	False	False	False
+_unknown	30028921.jpg	akm	0.0590	0.0144	0.2880	False	False	False
+_unknown	6081765.jpg	rk62	0.1181	0.0375	0.3728	False	False	False
+_unknown	84876861.jpg	ak74	0.1041	0.0137	0.5805	False	False	False
+ak	34600064.jpg	galil-arm	0.1094	0.0348	0.4504	False	False	False
+ak12	122652086.jpg	ak12	0.5857	0.5287	0.8511	True	True	False
+ak74	10483049.jpg	akm	0.0662	0.0023	0.9121	False	False	False
+ak74m	56804647.jpg	ak74m	0.2148	0.0309	0.9563	True	True	False
+akm	26442100.jpg	ak74	0.1261	0.0477	0.7002	False	False	False
+akms	162989685.jpg	ak105	0.1153	0.0071	0.7732	False	False	False
+aks	56821696.jpg	ak105	0.1983	0.1200	0.7123	False	True	False
+aks74	44285060.jpg	ak74	0.2593	0.1714	0.8644	True	False	False
+aks74u	26442108.jpg	aks74u	0.2496	0.1286	0.7452	True	True	False
+beryl	68415828.jpg	ak12	0.1723	0.0364	0.7682	False	True	False
+m70ab2	19765743.jpg	pm65	0.3015	0.2281	0.7371	True	False	False
+pm65	3674991.jpg	pm65	0.1192	0.0555	0.4355	False	True	False
+top1=4/12, top3=6/12, acceptedCorrect=3/5, rejectedUnknown=5/5
